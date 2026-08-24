@@ -209,6 +209,7 @@ export class LspClient extends EventEmitter {
 						workspace: {
 							workspaceFolders: true,
 							symbol: {},
+							didChangeWatchedFiles: { dynamicRegistration: true },
 						},
 					},
 					workspaceFolders: [
